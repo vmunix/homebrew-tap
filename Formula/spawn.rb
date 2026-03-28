@@ -5,8 +5,8 @@ class Spawn < Formula
   sha256 "fcf031d023fd1c7d4de96ea0edc9064a0e79350355a7bd893c149d57107d2d24"
   license "MIT"
 
-  depends_on :macos
   depends_on xcode: ["16.0", :build]
+  depends_on :macos
 
   def install
     system "swift", "build", "-c", "release", "--disable-sandbox"
@@ -14,6 +14,6 @@ class Spawn < Formula
   end
 
   test do
-    assert_match "Sandboxed AI coding agents", shell_output("#{bin}/spawn --help 2>&1", 0)
+    assert_match "Sandboxed AI coding agents", shell_output("#{bin}/spawn --help 2>&1")
   end
 end
