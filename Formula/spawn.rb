@@ -1,8 +1,8 @@
 class Spawn < Formula
   desc "Sandboxed AI coding agents on macOS"
   homepage "https://github.com/vmunix/spawn"
-  url "https://github.com/vmunix/spawn/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "be6e529cc125d617a4c8689768a50c133dea9e841ebdbe257a633e943b32bdb8"
+  url "https://github.com/vmunix/spawn/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "fcf031d023fd1c7d4de96ea0edc9064a0e79350355a7bd893c149d57107d2d24"
   license "MIT"
 
   depends_on :macos
